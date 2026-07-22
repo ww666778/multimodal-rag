@@ -1,0 +1,58 @@
+[
+  {
+    "id": "doc_0",
+    "image_path": "data/images/cell_membrane.png",
+    "title": "细胞膜结构示意图",
+    "text": "细胞膜是包围在细胞外面的一层薄膜，主要由磷脂双分子层和蛋白质组成。磷脂分子排列成双层结构，亲水头部朝外，疏水尾部朝内。膜蛋白镶嵌在磷脂双分子层中，负责物质运输和信号传递。",
+    "concept": "cell"
+  },
+  {
+    "id": "doc_1",
+    "image_path": "data/images/neural_network.png",
+    "title": "神经网络结构",
+    "text": "神经网络由输入层、隐藏层和输出层组成。每个神经元接收上一层的输出，经过加权求和和激活函数后传递给下一层。深度学习使用多层隐藏层来提取数据的层次化特征表示。",
+    "concept": "network"
+  },
+  {
+    "id": "doc_2",
+    "image_path": "data/images/transformer_architecture.png",
+    "title": "Transformer 架构图",
+    "text": "Transformer 由编码器和解码器堆叠而成。每个编码器层包含多头自注意力机制和前馈神经网络。位置编码用于捕捉序列顺序信息。自注意力公式为 Attention(Q,K,V)=softmax(QK^T/√d_k)V。",
+    "concept": "blocks"
+  },
+  {
+    "id": "doc_3",
+    "image_path": "data/images/rag_pipeline.png",
+    "title": "RAG 检索增强生成流水线",
+    "text": "RAG 流水线分为离线索引和在线查询两个阶段。离线阶段将文档切块并编码存入向量数据库。在线阶段将用户查询编码后在向量库中检索最相关的 Top-K 个文档块，将它们与查询一起交给 LLM 生成回答。",
+    "concept": "flow"
+  },
+  {
+    "id": "doc_4",
+    "image_path": "data/images/cnn_convolution.png",
+    "title": "CNN 卷积操作示意",
+    "text": "卷积神经网络使用卷积核在输入图像上滑动，每次计算局部区域的加权和。多个卷积核可以提取不同的特征（边缘、纹理、形状等）。池化层用于降低特征图的分辨率，减少计算量。",
+    "concept": "grid"
+  },
+  {
+    "id": "doc_5",
+    "image_path": "data/images/attention_heatmap.png",
+    "title": "注意力热力图",
+    "text": "自注意力机制计算序列中每个位置对其他所有位置的关注权重。注意力权重形成一个矩阵，热力图用颜色深浅展示权重的大小。多头注意力允许模型从不同的表示子空间学习不同的关注模式。",
+    "concept": "dots"
+  },
+  {
+    "id": "doc_6",
+    "image_path": "data/images/python_logo.png",
+    "title": "Python 编程语言",
+    "text": "Python 是一种解释型、面向对象的高级编程语言。它具有简洁的语法和丰富的标准库，广泛应用于数据科学、机器学习、Web 开发等领域。Python 的装饰器、生成器和上下文管理器是其独特的语言特性。",
+    "concept": "logo"
+  },
+  {
+    "id": "doc_7",
+    "image_path": "data/images/database_schema.png",
+    "title": "数据库 Schema 设计",
+    "text": "关系型数据库使用表来组织数据，每张表包含若干列（字段）。主键用于唯一标识每条记录，外键用于建立表之间的关联。索引可以加速查询但会增加写入开销。向量数据库专门为高维向量检索优化。",
+    "concept": "tables"
+  }
+]
